@@ -33,6 +33,7 @@ namespace Unit3TestCases.Tests
             // ATTACHMENT: a file added to the report
             File.WriteAllText("note.txt", "Option 2 was selected");
             AllureApi.AddAttachment("My note", "text/plain", "note.txt");
+             throw new Exception("Something broke");
         }
     }
 }
