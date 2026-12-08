@@ -21,7 +21,7 @@ namespace Unit3TestCases.Tests
 
             Assert.That(
                 dropdownPage.ChooseFromDropdownField(),
-                Does.Contain("Option 1"));
+                Does.Contain("Option 2"));
         }
     }
 }
